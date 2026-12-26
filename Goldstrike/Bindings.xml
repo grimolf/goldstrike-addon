@@ -1,0 +1,23 @@
+<Bindings>
+  <Binding name="GOLDSTRIKE_SMART" header="GOLDSTRIKE" category="ADDONS">
+    Goldstrike_Smart()
+  </Binding>
+  <Binding name="GOLDSTRIKE_BUY" category="ADDONS">
+    Goldstrike_BuyNext()
+  </Binding>
+  <Binding name="GOLDSTRIKE_TOGGLE" category="ADDONS">
+    Goldstrike_Toggle()
+  </Binding>
+  <Binding name="GOLDSTRIKE_POST" category="ADDONS">
+    Goldstrike_Post()
+  </Binding>
+  <Binding name="GOLDSTRIKE_CANCEL" category="ADDONS">
+    Goldstrike_CancelNext()
+  </Binding>
+  <Binding name="GOLDSTRIKE_CONFIRM" category="ADDONS">
+    Goldstrike_Confirm()
+  </Binding>
+  <Binding name="GOLDSTRIKE_POSTNEXT" category="ADDONS">
+    Goldstrike_PostNext()
+  </Binding>
+</Bindings>

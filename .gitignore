@@ -1,0 +1,8 @@
+# Release files are attached to GitHub releases, never committed
+*.zip
+*.pdf
+
+# Editor and OS files
+.vscode/
+__MACOSX/
+.DS_Store

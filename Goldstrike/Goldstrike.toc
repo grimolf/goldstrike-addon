@@ -1,0 +1,11 @@
+## Interface: 16001, 120000, 120001, 120005, 120007, 11507, 11508, 50500, 50501, 50502, 40402
+## Title: Goldstrike
+## Notes: Auction House sniper, seller, price database and ledger. One purchase, post or cancel per key press.
+## Author: Grimolf
+## Version: 2.0.3
+## SavedVariables: GoldstrikeDB, FlipSniperDB
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+
+Goldstrike.lua
+Modules.lua
+Skin.lua
